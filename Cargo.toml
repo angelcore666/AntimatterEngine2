@@ -1,0 +1,28 @@
+[package]
+name = "antimatter_engine"
+version = "0.1.0"
+edition = "2024"
+description = "AntimatterEngine - Realistic 3D Game Engine Foundation in Rust"
+
+[dependencies]
+bevy = { version = "0.20", features = ["bevy_pbr", "bevy_gltf", "tonemapping_luts", "jpeg", "png", "webp", "hdr"] }
+bevy_egui = "0.43"
+avian3d = { version = "0.8", features = ["debug-plugin"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Enable basic optimizations for our crate in dev mode with lightweight line-table debug info
+# (prevents Windows GNU DWARF debug sections from exceeding Windows' 2 GB PE SizeOfImage limit)
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+# Optimize dependencies (Bevy, Avian3D, egui) without massive embedded DWARF debug symbols
+[profile.dev.package."*"]
+opt-level = 2
+debug = false
+
+[profile.release]
+codegen-units = 1
+lto = "thin"
+strip = "debuginfo"

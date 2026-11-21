@@ -1,0 +1,12 @@
+{
+  "name": "Dark Rubber",
+  "base_color": [0.14, 0.15, 0.16, 1.0],
+  "metallic": 0.0,
+  "perceptual_roughness": 0.88,
+  "reflectance": 0.25,
+  "clearcoat": 0.0,
+  "clearcoat_roughness": 0.3,
+  "emissive_color": [0.0, 0.0, 0.0],
+  "emissive_intensity": 0.0,
+  "texture_path": null
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Emerald Gloss",
+  "base_color": [0.10, 0.62, 0.44, 1.0],
+  "metallic": 0.1,
+  "perceptual_roughness": 0.15,
+  "reflectance": 0.7,
+  "clearcoat": 0.85,
+  "clearcoat_roughness": 0.08,
+  "emissive_color": [0.0, 0.0, 0.0],
+  "emissive_intensity": 0.0,
+  "texture_path": null
+}

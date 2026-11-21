@@ -1,0 +1,12 @@
+{
+  "name": "Brushed Steel",
+  "base_color": [0.76, 0.79, 0.82, 1.0],
+  "metallic": 0.92,
+  "perceptual_roughness": 0.28,
+  "reflectance": 0.65,
+  "clearcoat": 0.0,
+  "clearcoat_roughness": 0.1,
+  "emissive_color": [0.0, 0.0, 0.0],
+  "emissive_intensity": 0.0,
+  "texture_path": null
+}

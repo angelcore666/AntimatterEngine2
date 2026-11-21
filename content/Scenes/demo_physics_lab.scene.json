@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "world": {
+    "sun_elevation_deg": 12.0,
+    "sun_azimuth_deg": 235.0,
+    "sun_illuminance": 100000.0,
+    "exposure_ev100": 12.5,
+    "bloom_intensity": 0.18,
+    "gravity": [0.0, -9.81, 0.0],
+    "show_grid": true,
+    "show_colliders": false,
+    "show_gizmos": true,
+    "snap_enabled": false,
+    "snap_step": 0.5,
+    "shadow_maps": true
+  },
+  "entities": [
+    {
+      "name": "Directional Sun",
+      "kind": "DirectionalLight",
+      "parent_index": null,
+      "translation": [0.0, 20.0, 0.0],
+      "rotation_quat": [0.0, 0.0, 0.0, 1.0],
+      "scale": [1.0, 1.0, 1.0],
+      "visible": true,
+      "material": null,
+      "physics": null,
+      "collider": null,
+      "light": {
+        "color": [1.0, 1.0, 1.0, 1.0],
+        "intensity": 100000.0,
+        "range": 0.0,
+        "inner_angle": 0.0,
+        "outer_angle": 0.0,
+        "shadows": true
+      }
+    },
+    {
+      "name": "Lab Floor",
+      "kind": { "Primitive": "Plane" },
+      "parent_index": null,
+      "translation": [0.0, -0.04, 0.0],
+      "rotation_quat": [0.0, 0.0, 0.0, 1.0],
+      "scale": [28.0, 1.0, 28.0],
+      "visible": true,
+      "material": {
+        "name": "Studio Floor",
+        "base_color": [0.85, 0.87, 0.90, 1.0],
+        "metallic": 0.08,
+        "perceptual_roughness": 0.58,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [0.0, 0.0, 0.0],
+        "emissive_intensity": 0.0,
+        "texture_path": "Textures/checker_albedo.png",
+        "uv_scale": 14.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Static",
+        "mass": 0.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [false, false, false],
+        "lock_rotation": [false, false, false]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [1.0, 1.0, 1.0],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.7,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Bouncy Sphere Alpha",
+      "kind": { "Primitive": "Sphere" },
+      "parent_index": null,
+      "translation": [-1.8, 5.2, 0.0],
+      "rotation_quat": [0.0, 0.0, 0.0, 1.0],
+      "scale": [1.2, 1.2, 1.2],
+      "visible": true,
+      "material": {
+        "name": "Chrome Mirror",
+        "base_color": [0.95, 0.96, 0.98, 1.0],
+        "metallic": 1.0,
+        "perceptual_roughness": 0.04,
+        "reflectance": 0.9,
+        "clearcoat": 0.2,
+        "clearcoat_roughness": 0.05,
+        "emissive_color": [0.0, 0.0, 0.0],
+        "emissive_intensity": 0.0,
+        "texture_path": null
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 2.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.02,
+        "angular_damping": 0.05,
+        "lock_translation": [false, false, false],
+        "lock_rotation": [false, false, false]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [1.0, 1.0, 1.0],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.92,
+        "friction": 0.2,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Bouncy Sphere Beta",
+      "kind": { "Primitive": "Sphere" },
+      "parent_index": null,
+      "translation": [0.0, 6.8, 0.0],
+      "rotation_quat": [0.0, 0.0, 0.0, 1.0],
+      "scale": [1.2, 1.2, 1.2],
+      "visible": true,
+      "material": {
+        "name": "Polished Gold",
+        "base_color": [0.98, 0.78, 0.32, 1.0],
+        "metallic": 1.0,
+        "perceptual_roughness": 0.14,
+        "reflectance": 0.85,
+        "clearcoat": 0.15,
+        "clearcoat_roughness": 0.08,
+        "emissive_color": [0.0, 0.0, 0.0],
+        "emissive_intensity": 0.0,
+        "texture_path": null
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 4.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.02,
+        "angular_damping": 0.05,
+        "lock_translation": [false, false, false],
+        "lock_rotation": [false, false, false]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [1.0, 1.0, 1.0],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.65,
+        "friction": 0.35,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Heavy Rubber Cylinder",
+      "kind": { "Primitive": "Cylinder" },
+      "parent_index": null,
+      "translation": [1.8, 4.4, 0.0],
+      "rotation_quat": [0.22, 0.0, 0.12, 0.968],
+      "scale": [1.1, 1.6, 1.1],
+      "visible": true,
+      "material": {
+        "name": "Emerald Gloss",
+        "base_color": [0.10, 0.65, 0.45, 1.0],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.16,
+        "reflectance": 0.7,
+        "clearcoat": 0.9,
+        "clearcoat_roughness": 0.06,
+        "emissive_color": [0.0, 0.0, 0.0],
+        "emissive_intensity": 0.0,
+        "texture_path": null
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 6.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [false, false, false],
+        "lock_rotation": [false, false, false]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [1.0, 1.0, 1.0],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.25,
+        "friction": 0.8,
+        "is_sensor": false
+      },
+      "light": null
+    }
+  ]
+}

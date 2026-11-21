@@ -1,0 +1,1942 @@
+{
+  "version": 1,
+  "world": {
+    "sun_elevation_deg": 8.0,
+    "sun_azimuth_deg": 42.0,
+    "sun_illuminance": 100000.0,
+    "exposure_ev100": 13.0,
+    "bloom_intensity": 0.14,
+    "gravity": [
+      0.0,
+      -9.81,
+      0.0
+    ],
+    "show_grid": true,
+    "show_colliders": false,
+    "show_gizmos": true,
+    "snap_enabled": false,
+    "snap_step": 0.5,
+    "shadow_maps": true
+  },
+  "entities": [
+    {
+      "name": "Ground Floor",
+      "kind": {
+        "Primitive": "Plane"
+      },
+      "parent_index": null,
+      "translation": [
+        0.0,
+        -0.04,
+        0.0
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        26.0,
+        1.0,
+        26.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Studio Floor",
+        "base_color": [
+          0.85,
+          0.87,
+          0.9,
+          1.0
+        ],
+        "metallic": 0.05,
+        "perceptual_roughness": 0.65,
+        "reflectance": 0.45,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": "Textures/studio_grid.png",
+        "uv_scale": 13.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Static",
+        "mass": 0.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.25,
+        "friction": 0.75,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Physics Ramp",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": null,
+      "translation": [
+        -2.2,
+        2.3061595,
+        0.49147704
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        -0.15931821,
+        0.9872273
+      ],
+      "scale": [
+        3.6,
+        0.18,
+        2.2
+      ],
+      "visible": true,
+      "material": {
+        "name": "Brushed Steel",
+        "base_color": [
+          0.68,
+          0.7200001,
+          0.78,
+          1.0
+        ],
+        "metallic": 0.85,
+        "perceptual_roughness": 0.3,
+        "reflectance": 0.65,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Static",
+        "mass": 0.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.25,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Plane_02",
+      "kind": {
+        "Primitive": "Plane"
+      },
+      "parent_index": null,
+      "translation": [
+        0.64744914,
+        1.7951341,
+        0.5240667
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        2.341731,
+        1.0,
+        2.0771027
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Static",
+        "mass": 0.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Plane_10",
+      "kind": {
+        "Primitive": "Plane"
+      },
+      "parent_index": null,
+      "translation": [
+        5.6018534,
+        0.49844503,
+        -12.720411
+      ],
+      "rotation_quat": [
+        0.7071067,
+        7.902534e-9,
+        7.902533e-9,
+        0.70710677
+      ],
+      "scale": [
+        14.647577,
+        0.8816907,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Static",
+        "mass": 0.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Plane_11",
+      "kind": {
+        "Primitive": "Plane"
+      },
+      "parent_index": null,
+      "translation": [
+        12.700773,
+        0.50105953,
+        -1.7791657
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.7071067,
+        0.70710677
+      ],
+      "scale": [
+        5.8507047,
+        0.4158448,
+        29.683022
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Static",
+        "mass": 0.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Sphere_13",
+      "kind": {
+        "Primitive": "Sphere"
+      },
+      "parent_index": null,
+      "translation": [
+        -92.06246,
+        18.15872,
+        -31.162144
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.18,
+        "perceptual_roughness": 1.0,
+        "reflectance": 0.25,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Cube_04",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": null,
+      "translation": [
+        -0.7899369,
+        7.64067,
+        7.5980744
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Copper Capsule",
+      "kind": {
+        "Primitive": "Capsule"
+      },
+      "parent_index": null,
+      "translation": [
+        -2.5559926,
+        1.0930161,
+        1.3968723
+      ],
+      "rotation_quat": [
+        0.07447681,
+        -0.0082256785,
+        0.10946969,
+        0.9911619
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Aged Copper",
+        "base_color": [
+          0.85,
+          0.45000014,
+          0.28,
+          1.0
+        ],
+        "metallic": 0.88,
+        "perceptual_roughness": 0.34,
+        "reflectance": 0.6,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.5,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.5,
+        "friction": 0.45,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Polished Gold Torus",
+      "kind": {
+        "Primitive": "Torus"
+      },
+      "parent_index": null,
+      "translation": [
+        -0.2,
+        11.675024,
+        -1.6
+      ],
+      "rotation_quat": [
+        0.33017626,
+        0.15608647,
+        0.1558413,
+        0.9177877
+      ],
+      "scale": [
+        1.15,
+        1.15,
+        1.15
+      ],
+      "visible": true,
+      "material": {
+        "name": "Polished Gold",
+        "base_color": [
+          0.9800002,
+          0.78000003,
+          0.32000002,
+          1.0
+        ],
+        "metallic": 1.0,
+        "perceptual_roughness": 0.07,
+        "reflectance": 0.85,
+        "clearcoat": 0.15,
+        "clearcoat_roughness": 0.08,
+        "emissive_color": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "emissive_intensity": 0.2,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 3.2,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.45,
+        "friction": 0.4,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Cube_07",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": null,
+      "translation": [
+        -3.4497066,
+        10.579887,
+        7.8342996
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Cube_06",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": null,
+      "translation": [
+        -0.95712006,
+        10.579887,
+        -1.9662733
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Cone_08",
+      "kind": {
+        "Primitive": "Cone"
+      },
+      "parent_index": null,
+      "translation": [
+        4.314782,
+        10.765926,
+        5.6538844
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Emerald Cylinder",
+      "kind": {
+        "Primitive": "Cylinder"
+      },
+      "parent_index": null,
+      "translation": [
+        -3.399927,
+        0.749994,
+        -1.7999425
+      ],
+      "rotation_quat": [
+        -0.000012897031,
+        0.0005793712,
+        -0.0000026599525,
+        0.9999999
+      ],
+      "scale": [
+        1.0,
+        1.5,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Emerald Gloss",
+        "base_color": [
+          0.1,
+          0.62,
+          0.44,
+          1.0
+        ],
+        "metallic": 0.12,
+        "perceptual_roughness": 0.15,
+        "reflectance": 0.7,
+        "clearcoat": 0.85,
+        "clearcoat_roughness": 0.08,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.8,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.3,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Chrome Sphere",
+      "kind": {
+        "Primitive": "Sphere"
+      },
+      "parent_index": null,
+      "translation": [
+        -2.1999907,
+        3.5762532,
+        0.40000063
+      ],
+      "rotation_quat": [
+        -0.0000030680142,
+        -0.000012144856,
+        -0.0000043366786,
+        1.0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ],
+      "visible": true,
+      "material": {
+        "name": "Chrome Mirror",
+        "base_color": [
+          0.95,
+          0.96,
+          0.98,
+          1.0
+        ],
+        "metallic": 1.0,
+        "perceptual_roughness": 0.05,
+        "reflectance": 0.9,
+        "clearcoat": 0.2,
+        "clearcoat_roughness": 0.05,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 2.5,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.78,
+        "friction": 0.25,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Cube_05",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": null,
+      "translation": [
+        -0.7899369,
+        7.64067,
+        4.4688854
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Cube_03",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": null,
+      "translation": [
+        -2.564574,
+        7.6378765,
+        0.31898403
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Obsidian Cone",
+      "kind": {
+        "Primitive": "Cone"
+      },
+      "parent_index": null,
+      "translation": [
+        -1.6,
+        0.65,
+        2.2
+      ],
+      "rotation_quat": [
+        4.6467767e-9,
+        -0.00047759913,
+        1.0295564e-9,
+        0.9999999
+      ],
+      "scale": [
+        1.1,
+        1.3,
+        1.1
+      ],
+      "visible": true,
+      "material": {
+        "name": "Obsidian Clearcoat",
+        "base_color": [
+          0.06,
+          0.07,
+          0.09,
+          1.0
+        ],
+        "metallic": 0.25,
+        "perceptual_roughness": 0.2,
+        "reflectance": 0.85,
+        "clearcoat": 1.0,
+        "clearcoat_roughness": 0.05,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.4,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.25,
+        "friction": 0.6,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Torus_09",
+      "kind": {
+        "Primitive": "Torus"
+      },
+      "parent_index": null,
+      "translation": [
+        3.9274464,
+        9.479088,
+        -2.1070054
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Default PBR",
+        "base_color": [
+          0.78,
+          0.79999995,
+          0.84,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.42,
+        "reflectance": 0.5,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.0,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Directional Sun",
+      "kind": "DirectionalLight",
+      "parent_index": null,
+      "translation": [
+        19.878561,
+        4.1751933,
+        22.077377
+      ],
+      "rotation_quat": [
+        -0.065123275,
+        0.35749495,
+        0.024998484,
+        0.93130624
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": null,
+      "physics": null,
+      "collider": null,
+      "light": {
+        "color": [
+          0.99999994,
+          0.99999994,
+          0.99999994,
+          1.0
+        ],
+        "intensity": 100000.0,
+        "range": 0.0,
+        "inner_angle": 0.0,
+        "outer_angle": 0.0,
+        "shadows": true
+      }
+    },
+    {
+      "name": "Physics Tower",
+      "kind": "Empty",
+      "parent_index": null,
+      "translation": [
+        2.8,
+        0.0,
+        0.4
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": null,
+      "physics": null,
+      "collider": null,
+      "light": null
+    },
+    {
+      "name": "Antimatter Core",
+      "kind": {
+        "Primitive": "Sphere"
+      },
+      "parent_index": null,
+      "translation": [
+        -1.6394148,
+        9.454677,
+        0.0
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ],
+      "visible": true,
+      "material": {
+        "name": "Neon Cyan Core",
+        "base_color": [
+          0.120000005,
+          0.9000001,
+          1.0,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.18,
+        "reflectance": 0.5,
+        "clearcoat": 0.6,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.14999998,
+          0.92,
+          1.0
+        ],
+        "emissive_intensity": 12.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 1.4,
+        "gravity_scale": 0.3,
+        "linear_damping": 0.0,
+        "angular_damping": 0.0,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.35,
+        "friction": 0.55,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Steel Crate 01",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": 19,
+      "translation": [
+        0.00010251999,
+        0.5130163,
+        -0.00015211105
+      ],
+      "rotation_quat": [
+        -0.0001275913,
+        0.00044446648,
+        -0.000011561325,
+        0.99999994
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Chrome Mirror",
+        "base_color": [
+          0.95,
+          0.96,
+          0.98,
+          1.0
+        ],
+        "metallic": 1.0,
+        "perceptual_roughness": 0.05,
+        "reflectance": 0.9,
+        "clearcoat": 0.2,
+        "clearcoat_roughness": 0.05,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 0.2,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.22,
+        "friction": 0.65,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Amber Block 04",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": 19,
+      "translation": [
+        -0.4441378,
+        3.5716152,
+        -0.05218172
+      ],
+      "rotation_quat": [
+        -0.0000042405773,
+        0.26670468,
+        -0.000007797471,
+        0.9637783
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Amber Block 04",
+        "base_color": [
+          0.92,
+          0.6200003,
+          0.18000002,
+          1.0
+        ],
+        "metallic": 0.15,
+        "perceptual_roughness": 0.35,
+        "reflectance": 0.55,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 0.2,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.22,
+        "friction": 0.65,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Terracotta Block 02",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": 19,
+      "translation": [
+        -0.00003695488,
+        1.5302228,
+        0.000106573105
+      ],
+      "rotation_quat": [
+        -0.000018008228,
+        0.0900417,
+        -0.000027664979,
+        0.995938
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Terracotta Block 02",
+        "base_color": [
+          0.82,
+          0.36999983,
+          0.21999998,
+          1.0
+        ],
+        "metallic": 0.0,
+        "perceptual_roughness": 0.72,
+        "reflectance": 0.55,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": null,
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 0.2,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.22,
+        "friction": 0.65,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Carbon Crate 03",
+      "kind": {
+        "Primitive": "Cube"
+      },
+      "parent_index": 19,
+      "translation": [
+        -0.00010180473,
+        2.5514677,
+        -0.00006708503
+      ],
+      "rotation_quat": [
+        -0.00006746413,
+        0.17904872,
+        0.00011331454,
+        0.9838402
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": {
+        "name": "Carbon Crate 03",
+        "base_color": [
+          0.22,
+          0.23999998,
+          0.28,
+          1.0
+        ],
+        "metallic": 0.78,
+        "perceptual_roughness": 0.35,
+        "reflectance": 0.7,
+        "clearcoat": 0.0,
+        "clearcoat_roughness": 0.1,
+        "emissive_color": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "emissive_intensity": 0.0,
+        "texture_path": "Textures/carbon_weave.png",
+        "uv_scale": 1.0
+      },
+      "physics": {
+        "enabled": true,
+        "body_type": "Dynamic",
+        "mass": 0.2,
+        "gravity_scale": 1.0,
+        "linear_damping": 0.05,
+        "angular_damping": 0.08,
+        "lock_translation": [
+          false,
+          false,
+          false
+        ],
+        "lock_rotation": [
+          false,
+          false,
+          false
+        ]
+      },
+      "collider": {
+        "enabled": true,
+        "shape": "Auto",
+        "box_size": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "radius": 0.5,
+        "height": 1.0,
+        "restitution": 0.22,
+        "friction": 0.65,
+        "is_sensor": false
+      },
+      "light": null
+    },
+    {
+      "name": "Core Glow Light",
+      "kind": "PointLight",
+      "parent_index": 20,
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_quat": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "visible": true,
+      "material": null,
+      "physics": null,
+      "collider": null,
+      "light": {
+        "color": [
+          0.25,
+          0.9,
+          1.0,
+          1.0
+        ],
+        "intensity": 1200000.0,
+        "range": 14.0,
+        "inner_angle": 0.0,
+        "outer_angle": 0.0,
+        "shadows": true
+      }
+    }
+  ]
+}

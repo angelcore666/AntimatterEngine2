@@ -1,0 +1,12 @@
+{
+  "name": "Chrome Mirror",
+  "base_color": [0.95, 0.96, 0.98, 1.0],
+  "metallic": 1.0,
+  "perceptual_roughness": 0.05,
+  "reflectance": 0.9,
+  "clearcoat": 0.2,
+  "clearcoat_roughness": 0.05,
+  "emissive_color": [0.0, 0.0, 0.0],
+  "emissive_intensity": 0.0,
+  "texture_path": null
+}
